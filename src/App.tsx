@@ -39,7 +39,7 @@ function useRevealOnScroll() {
     targets.forEach((node) => observer.observe(node));
 
     return () => observer.disconnect();
-  });
+  }, []);
 }
 
 function Section({
