@@ -4,3 +4,6 @@ dist/
 *.log
 .env
 .env.*
+assets/source-video.mp4
+assets/**/source-video.mp4
+public/tutorial-assets/source-video.mp4

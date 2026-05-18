@@ -2398,16 +2398,11 @@ function GuidePage() {
             </a>
           </div>
         </div>
-        <video
+        <img
           className="tutorial-video"
-          controls
-          preload="metadata"
-          poster="/tutorial-assets/selected-frames/step-4-final-test.jpg"
-          aria-label="Source video for the large push button tutorial"
-        >
-          <source src="/tutorial-assets/source-video.mp4" type="video/mp4" />
-          This browser cannot play the downloaded MP4.
-        </video>
+          src="/tutorial-assets/selected-frames/step-4-final-test.jpg"
+          alt="Finished DIY pet button test setup"
+        />
       </section>
 
       <section className="tutorial-materials" id="materials">
