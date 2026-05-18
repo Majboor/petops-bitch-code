@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Large Push Button Tutorial</title>
+    <style>
+      :root {
+        color: #1d1c19;
+        background: #f5f2eb;
+        font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        background: #f5f2eb;
+      }
+
+      main {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 32px 0 44px;
+      }
+
+      header {
+        display: grid;
+        gap: 14px;
+        padding-bottom: 24px;
+        border-bottom: 1px solid #d8d1c4;
+      }
+
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+
+      h1 {
+        max-width: 760px;
+        font-size: clamp(32px, 5vw, 56px);
+        line-height: 1;
+        letter-spacing: 0;
+      }
+
+      header p {
+        max-width: 760px;
+        color: #555047;
+        font-size: 17px;
+        line-height: 1.55;
+      }
+
+      .materials {
+        display: grid;
+        gap: 10px;
+        margin: 24px 0 28px;
+        padding: 18px;
+        border: 1px solid #d8d1c4;
+        border-radius: 8px;
+        background: #fffdf8;
+      }
+
+      .materials h2 {
+        font-size: 18px;
+        line-height: 1.2;
+      }
+
+      .materials p {
+        color: #4f4a42;
+        font-size: 15px;
+        line-height: 1.55;
+      }
+
+      .video-reference {
+        display: grid;
+        gap: 12px;
+        margin: 24px 0 28px;
+        padding: 16px;
+        border: 1px solid #d8d1c4;
+        border-radius: 8px;
+        background: #fffdf8;
+      }
+
+      .video-reference h2 {
+        font-size: 18px;
+        line-height: 1.2;
+      }
+
+      .video-reference p {
+        color: #4f4a42;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .video-reference a {
+        color: #8f3d2b;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+      }
+
+      .video-frame {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        display: block;
+        object-fit: contain;
+        border: 1px solid #cfc7b8;
+        border-radius: 6px;
+        background: #1d1c19;
+      }
+
+      .steps {
+        display: grid;
+        gap: 18px;
+      }
+
+      .step {
+        display: grid;
+        grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
+        gap: 20px;
+        align-items: stretch;
+        padding: 16px;
+        border: 1px solid #d8d1c4;
+        border-radius: 8px;
+        background: #fffdf8;
+      }
+
+      figure {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+      }
+
+      img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        display: block;
+        object-fit: cover;
+        border: 1px solid #cfc7b8;
+        border-radius: 6px;
+        background: #ede8de;
+      }
+
+      figcaption {
+        color: #6a6256;
+        font-size: 13px;
+        line-height: 1.4;
+      }
+
+      .step-copy {
+        display: grid;
+        align-content: start;
+        gap: 12px;
+      }
+
+      .step-title {
+        display: grid;
+        gap: 6px;
+      }
+
+      .step-title span {
+        width: fit-content;
+        color: #8f3d2b;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .step-title h2 {
+        font-size: clamp(22px, 3vw, 34px);
+        line-height: 1.06;
+        letter-spacing: 0;
+      }
+
+      .step-copy p {
+        color: #403c35;
+        font-size: 15px;
+        line-height: 1.58;
+      }
+
+      .checks {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .checks li {
+        position: relative;
+        padding-left: 17px;
+        color: #403c35;
+        font-size: 14px;
+        line-height: 1.48;
+      }
+
+      .checks li::before {
+        content: "";
+        position: absolute;
+        top: 0.62em;
+        left: 0;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #8f3d2b;
+      }
+
+      .archive {
+        margin-top: 22px;
+        color: #6a6256;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      @media (max-width: 780px) {
+        main {
+          width: min(100% - 24px, 1120px);
+          padding-top: 24px;
+        }
+
+        .step {
+          grid-template-columns: 1fr;
+          padding: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Large Push Button Tutorial</h1>
+        <p>
+          A four-step build guide from the video “How to make big push button switch that works like real”.
+          The selected frames show the clearest construction states: faceplate, contacts, plunger, and test wiring.
+        </p>
+      </header>
+
+      <section class="video-reference" aria-labelledby="video-heading">
+        <h2 id="video-heading">Source video</h2>
+        <video
+          class="video-frame"
+          controls
+          preload="metadata"
+          poster="assets/selected-frames/step-4-final-test.jpg"
+          aria-label="Downloaded source video for the large push button tutorial"
+        >
+          <source src="assets/source-video.mp4" type="video/mp4" />
+          This browser cannot play the downloaded MP4.
+        </video>
+        <p>
+          The local MP4 is embedded here because YouTube iframes can fail inside file previews.
+          Original video:
+          <a href="https://www.youtube.com/watch?v=FCp8yZwVhvk">https://www.youtube.com/watch?v=FCp8yZwVhvk</a>
+        </p>
+      </section>
+
+      <section class="materials" aria-labelledby="materials-heading">
+        <h2 id="materials-heading">Materials visible in the build</h2>
+        <p>
+          Corrugated cardboard, printed template or measured square layout, craft knife, aluminum foil, craft sticks,
+          hot glue, white paper, a strip from a plastic bottle, red paper or tape, small black pads, rubber band or
+          elastic cord, wire, LED, battery holder, and a small battery.
+        </p>
+      </section>
+
+      <section class="steps" aria-label="Four tutorial steps">
+        <article class="step">
+          <figure>
+            <img
+              src="assets/selected-frames/step-1-template-cutout.jpg"
+              alt="Cardboard faceplate with a circular center hole and matching circular cardboard disk"
+            />
+            <figcaption>Selected frame: 00:30. The top plate and matching plunger disk are both visible.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 1</span>
+              <h2>Cut the faceplate and plunger disk</h2>
+            </div>
+            <p>
+              Transfer the square template to cardboard, mark the center circle, and cut the circle out cleanly.
+              Keep the round disk because it becomes the cap inside the red push cylinder.
+            </p>
+            <ul class="checks">
+              <li>Keep the center hole slightly larger than the plunger so it can move without scraping.</li>
+              <li>Mark the corner screw-pad positions before covering the faceplate later.</li>
+              <li>Trim rough cardboard fibers from the hole; friction here makes the button feel stuck.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="step">
+          <figure>
+            <img
+              src="assets/selected-frames/step-2-foil-contact-base.jpg"
+              alt="Square cardboard base with foil-wrapped legs and foil contact strips attached"
+            />
+            <figcaption>Selected frame: 02:15. This is the clearest full view of the contact base.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 2</span>
+              <h2>Build the foil contact platform</h2>
+            </div>
+            <p>
+              Wrap narrow cardboard strips or craft-stick supports in aluminum foil, then glue them to the base.
+              These foil paths act as the switch terminals: one side carries power in, the other carries power out.
+            </p>
+            <ul class="checks">
+              <li>Leave two foil leads standing up at the rear so the plunger bridge can touch them when pressed.</li>
+              <li>Fold the foil tightly around each support; loose foil gives unreliable electrical contact.</li>
+              <li>Use hot glue on the cardboard side, not between the foil surfaces that need to conduct.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="step">
+          <figure>
+            <img
+              src="assets/selected-frames/step-3-plunger-faceplate.jpg"
+              alt="Red cylindrical plunger set through the top plate with a foil bridge and green elastic return"
+            />
+            <figcaption>Selected frame: 06:20. The moving plunger bridge and return elastic are both exposed.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 3</span>
+              <h2>Assemble the moving button</h2>
+            </div>
+            <p>
+              Roll the bottle plastic into a cylinder, wrap it with white paper, cover it in red, and glue the saved
+              cardboard disk into the top. Add a foil-wrapped bridge across the lower part of the plunger and use the
+              elastic cord as the return so the button rises after each press.
+            </p>
+            <ul class="checks">
+              <li>The foil bridge should sit low enough to touch the fixed foil leads only when the button is pressed.</li>
+              <li>Center the cylinder in the faceplate hole before final gluing so the travel stays vertical.</li>
+              <li>Test the return action by hand before closing the box; it is harder to adjust afterward.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="step">
+          <figure>
+            <img
+              src="assets/selected-frames/step-4-final-test.jpg"
+              alt="Finished large red push button connected to a battery holder and LED while being pressed"
+            />
+            <figcaption>Selected frame: 07:03. The LED circuit is connected during the final press test.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 4</span>
+              <h2>Wire it and test the press</h2>
+            </div>
+            <p>
+              Close the cardboard box, mount the foil-covered faceplate, and connect the two switch leads into a simple
+              battery-and-LED circuit. When the red plunger goes down, its foil bridge connects the two fixed foil leads
+              and completes the circuit.
+            </p>
+            <ul class="checks">
+              <li>If the LED stays off, check that foil touches foil at the bottom of the button travel.</li>
+              <li>If the LED stays on, increase the gap between the fixed foil leads and the moving foil bridge.</li>
+              <li>Press from the center of the red cylinder; side pressure can twist the cardboard mechanism.</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <p class="archive">
+        Source video saved at assets/source-video.mp4. The full one-second extraction is in assets/all-frames/,
+        with review contact sheets in assets/contact-sheets/.
+      </p>
+    </main>
+  </body>
+</html>
