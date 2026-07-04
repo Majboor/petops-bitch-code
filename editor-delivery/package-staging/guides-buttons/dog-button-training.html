@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How to Train Your Dog to Press a Button</title>
+    <style>
+      :root {
+        color: #1d1c19;
+        background: #f5f2eb;
+        font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        background: #f5f2eb;
+      }
+
+      main {
+        width: min(1120px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 32px 0 44px;
+      }
+
+      header {
+        display: grid;
+        gap: 14px;
+        padding-bottom: 24px;
+        border-bottom: 1px solid #d8d1c4;
+      }
+
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+
+      h1 {
+        max-width: 820px;
+        font-size: clamp(32px, 5vw, 54px);
+        line-height: 1;
+        letter-spacing: 0;
+      }
+
+      header p,
+      .note p,
+      .source p {
+        max-width: 830px;
+        color: #555047;
+        font-size: 16px;
+        line-height: 1.55;
+      }
+
+      .source,
+      .note {
+        display: grid;
+        gap: 12px;
+        margin: 24px 0 28px;
+        padding: 16px;
+        border: 1px solid #d8d1c4;
+        border-radius: 8px;
+        background: #fffdf8;
+      }
+
+      .source h2,
+      .note h2 {
+        font-size: 18px;
+        line-height: 1.2;
+      }
+
+      video {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        display: block;
+        object-fit: contain;
+        border: 1px solid #cfc7b8;
+        border-radius: 6px;
+        background: #1d1c19;
+      }
+
+      .steps {
+        display: grid;
+        gap: 18px;
+      }
+
+      .step {
+        display: grid;
+        grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
+        gap: 20px;
+        padding: 16px;
+        border: 1px solid #d8d1c4;
+        border-radius: 8px;
+        background: #fffdf8;
+      }
+
+      figure {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+      }
+
+      img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        display: block;
+        object-fit: cover;
+        border: 1px solid #cfc7b8;
+        border-radius: 6px;
+        background: #ede8de;
+      }
+
+      figcaption {
+        color: #6a6256;
+        font-size: 13px;
+        line-height: 1.4;
+      }
+
+      .step-copy {
+        display: grid;
+        align-content: start;
+        gap: 12px;
+      }
+
+      .step-title {
+        display: grid;
+        gap: 6px;
+      }
+
+      .step-title span {
+        width: fit-content;
+        color: #8f3d2b;
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .step-title h2 {
+        font-size: clamp(22px, 3vw, 32px);
+        line-height: 1.06;
+        letter-spacing: 0;
+      }
+
+      .step-copy p {
+        color: #403c35;
+        font-size: 15px;
+        line-height: 1.58;
+      }
+
+      .checks {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .checks li {
+        position: relative;
+        padding-left: 17px;
+        color: #403c35;
+        font-size: 14px;
+        line-height: 1.48;
+      }
+
+      .checks li::before {
+        content: "";
+        position: absolute;
+        top: 0.62em;
+        left: 0;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #8f3d2b;
+      }
+
+      .archive {
+        margin-top: 22px;
+        color: #6a6256;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      @media (max-width: 780px) {
+        main {
+          width: min(100% - 24px, 1120px);
+          padding-top: 24px;
+        }
+
+        .step {
+          grid-template-columns: 1fr;
+          padding: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>How to Train Your Dog to Press a Button</h1>
+        <p>
+          A four-step training guide from “Teach your dog to TALK using buttons”. The sequence focuses on building
+          value for the button, shaping a deliberate press, and adding a cue only after the dog understands the action.
+        </p>
+      </header>
+
+      <section class="source" aria-labelledby="source-heading">
+        <h2 id="source-heading">Source video</h2>
+        <video
+          controls
+          preload="metadata"
+          poster="assets/dog-button-training/selected-frames/step-4-cue-the-touch.jpg"
+          aria-label="Downloaded source video for training a dog to press a button"
+        >
+          <source src="assets/dog-button-training/source-video.mp4" type="video/mp4" />
+          This browser cannot play the downloaded MP4.
+        </video>
+      </section>
+
+      <section class="note" aria-labelledby="setup-heading">
+        <h2 id="setup-heading">Before you start</h2>
+        <p>
+          Use tiny treats, a quiet room, and short sessions. If your dog does not already offer a paw, teach that first;
+          it gives the dog a familiar movement that transfers cleanly to pressing a button.
+        </p>
+      </section>
+
+      <section class="steps" aria-label="Four button-training steps">
+        <article class="step">
+          <figure>
+            <img
+              src="assets/dog-button-training/selected-frames/step-1-place-button.jpg"
+              alt="Trainer places a talking button on the floor while the dog stands nearby"
+            />
+            <figcaption>Selected frame: 00:30. The trainer controls the button position and keeps it easy to reach.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 1</span>
+              <h2>Place the button where the dog can succeed</h2>
+            </div>
+            <p>
+              Put the button flat on the floor in front of the dog and stabilize it with your hand. At first, the goal
+              is not the perfect press; the goal is making the button interesting and safe to investigate.
+            </p>
+            <ul class="checks">
+              <li>Start with the button close to the dog’s front paws, not off to the side.</li>
+              <li>Keep your treats ready so the reward can happen immediately after contact.</li>
+              <li>Do not repeat the cue yet; reward curiosity and movement toward the button.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="step">
+          <figure>
+            <img
+              src="assets/dog-button-training/selected-frames/step-2-build-interest.jpg"
+              alt="Dog lowers its head near the button while the trainer holds it steady"
+            />
+            <figcaption>Selected frame: 00:48. The dog is investigating the button before a clean press is required.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 2</span>
+              <h2>Reward attention and contact</h2>
+            </div>
+            <p>
+              Mark and reward any useful interaction: looking at the button, sniffing it, leaning toward it, or touching
+              the edge. This creates value around the object before asking for a stronger paw movement.
+            </p>
+            <ul class="checks">
+              <li>Mark the exact moment of contact with a clicker or a short word like “yes”.</li>
+              <li>Reward away from the button so the dog has to come back and try again.</li>
+              <li>If the dog only noses the button, keep rewarding briefly; paw presses often appear after confidence rises.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="step">
+          <figure>
+            <img
+              src="assets/dog-button-training/selected-frames/step-3-mark-first-press.jpg"
+              alt="Dog stands over the button while the trainer marks a paw press"
+            />
+            <figcaption>Selected frame: 01:26. The trainer marks as the dog’s paw lands on the button.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 3</span>
+              <h2>Mark the first real paw press</h2>
+            </div>
+            <p>
+              When the paw lands on the button, mark immediately and pay well. This is the moment the dog learns that
+              pressing is the behavior that earns the reward, not just standing near the device.
+            </p>
+            <ul class="checks">
+              <li>Reward the press even if it is messy, light, or partly on the button edge.</li>
+              <li>Keep your body still so your hand does not become the cue by accident.</li>
+              <li>Repeat until the dog starts offering paw-to-button contact without being lured.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="step">
+          <figure>
+            <img
+              src="assets/dog-button-training/selected-frames/step-4-cue-the-touch.jpg"
+              alt="Dog presses the button with a paw while the trainer holds a reward nearby"
+            />
+            <figcaption>Selected frame: 02:12. The button press is now deliberate enough to attach a cue.</figcaption>
+          </figure>
+          <div class="step-copy">
+            <div class="step-title">
+              <span>Step 4</span>
+              <h2>Add the cue and fade your help</h2>
+            </div>
+            <p>
+              Once the dog offers the press reliably, say the cue before the movement, then reward the completed press.
+              Gradually move your hand farther away so the button itself becomes the target.
+            </p>
+            <ul class="checks">
+              <li>Use one cue consistently, such as “touch” or the word recorded on the button.</li>
+              <li>If the dog stalls, go back to rewarding small contact for a few reps.</li>
+              <li>End the session while the dog is still eager; button fluency comes from many short wins.</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <p class="archive">
+        Source video saved at assets/dog-button-training/source-video.mp4. Full one-second frame extraction is in
+        assets/dog-button-training/all-frames/, with timestamp review sheets in assets/dog-button-training/contact-sheets/.
+      </p>
+    </main>
+  </body>
+</html>

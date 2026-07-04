@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,900
+STEP 1: Confirm form fields and IDs
+
+2
+00:00:03,900 --> 00:00:07,800
+STEP 2: Keep Step 1 cosmetic only
+
+3
+00:00:07,800 --> 00:00:11,730
+STEP 3: Submit once, then show success
